@@ -1,0 +1,28 @@
+총 사용자 수,86
+내향형(I) 사용자 수,53
+외향형(E) 사용자 수,33
+남성 사용자 수,41
+여성 사용자 수,40
+평균 나이,28.37209302
+MBTI: INTJ,7
+MBTI: INTP,5
+MBTI: INFJ,8
+MBTI: INFP,10
+MBTI: ISTJ,6
+MBTI: ISFJ,4
+MBTI: ISTP,6
+MBTI: ISFP,7
+MBTI: ENTJ,3
+MBTI: ENTP,4
+MBTI: ENFJ,7
+MBTI: ENFP,8
+MBTI: ESTJ,3
+MBTI: ESFJ,2
+MBTI: ESTP,3
+MBTI: ESFP,3
+혼자 여행'(solo=1) 사용자 수,35
+혼자 여행 아님'(solo=0) 사용자 수,51
+,
+I 비율 (phat),0.6162790698
+Z 통계량,2.15
+p-value,0.0158
